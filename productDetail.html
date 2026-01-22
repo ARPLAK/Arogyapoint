@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details | ArogyaPoint</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Rubik:wght@600&family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-[#E7E7E3] text-gray-800">
+
+<!-- PAGE WRAPPER -->
+<div class="max-w-[1440px] min-h-[1549px] mx-auto flex">
+
+  <!-- SIDEBAR -->
+  <aside class="w-64 bg-white border-r border-[#23232133]">
+
+    <div class="p-6 font-bold text-green-700 text-xl">
+      ArogyaPoint
+    </div>
+
+    <nav class="px-4 space-y-2 text-sm">
+      <a href="#" class="flex items-center gap-2 p-3 rounded bg-green-600 text-white">
+        All Products
+      </a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Coupon</a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Add New Product</a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Order List</a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Customer</a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Stock List</a>
+      <a href="#" class="block p-3 rounded hover:bg-gray-100">Returns</a>
+
+      <div class="mt-4 text-gray-500 uppercase text-xs">Categories</div>
+      <a href="#" class="block p-2 pl-4 hover:bg-gray-100">Food</a>
+      <a href="#" class="block p-2 pl-4 hover:bg-gray-100">Beverage</a>
+      <a href="#" class="block p-2 pl-4 hover:bg-gray-100">Tea Product</a>
+      <a href="#" class="block p-2 pl-4 hover:bg-gray-100">Coffee Product</a>
+    </nav>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 flex flex-col">
+
+    <!-- HEADER -->
+    <header class="bg-[#0C3D20] border-b border-[#23232133]">
+      <div class="h-[96px] px-6 flex items-center">
+
+        <!-- Logo -->
+        <img
+          src="assets/images/arogya-logo.png"
+          alt="ArogyaPoint Logo"
+          class="w-[160px] object-contain"
+        />
+
+        <!-- Search -->
+        <div class="flex-1 flex justify-center">
+          <div class="relative w-[520px]">
+            <input
+              type="text"
+              placeholder="Search Products, Categories, Brands and More"
+              class="w-full h-[40px] px-4 pr-10 rounded-md text-sm
+                     bg-white text-gray-800 focus:outline-none"
+            />
+            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500">
+              🔍
+            </span>
+          </div>
+        </div>
+
+        <!-- Notification + Admin -->
+        <div class="flex items-center gap-[40px]">
+
+          <!-- Notification -->
+          <div class="relative w-[35px] h-[35px]">
+
+            <div
+              class="absolute top-[2.19px] left-[4.36px]
+                     w-[26.27px] h-[30.63px]
+                     bg-white border border-[0.05px] border-white
+                     flex items-center justify-center"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                class="w-full h-full text-[#0C3D20]"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V4a2 2 0 10-4 0v1.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0a3 3 0 11-6 0h6z"
+                />
+              </svg>
+            </div>
+
+            <div
+              class="absolute top-[2px] right-[2px]
+                     w-[13px] h-[13px]
+                     bg-[#FF7A52] rounded-full
+                     flex items-center justify-center"
+            >
+              <span
+                class="text-[8px] leading-[13px] font-semibold
+                       font-['Montserrat'] uppercase text-white"
+              >
+                0
+              </span>
+            </div>
+          </div>
+
+          <!-- Admin -->
+          <button
+            class="h-[36px] px-5 rounded-md text-sm font-medium
+                   border border-white text-white"
+          >
+            ADMIN
+          </button>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <section class="p-6">
+
+      <!-- PRODUCT DETAILS TITLE -->
+      <div class="w-[1130px] min-h-[54px] flex items-start gap-[24px] mb-6">
+
+        <div class="w-[293px] min-h-[54px] flex flex-col gap-[4px]">
+          <h1 class="text-[24px] leading-[24px] font-semibold font-['Rubik'] text-black">
+            Product Details
+          </h1>
+          <p class="text-[16px] leading-[16px] font-semibold font-['Open_Sans'] text-black/80">
+            Home &gt; All Products &gt; Product Details
+          </p>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT DETAILS PAGE -->
+      <div
+        class="w-[1108px] min-h-[1288px]
+               bg-white rounded-[16px]
+               p-[24px]
+               flex flex-col gap-[40px]"
+      >
+
+        <!-- INNER GRID -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-[40px]">
+
+          <!-- LEFT FORM -->
+          <div class="lg:col-span-2 space-y-4">
+
+            <div>
+              <label class="text-sm font-medium">Product Name</label>
+              <input class="w-full h-[42px] px-3 border rounded-lg" />
+            </div>
+
+            <div>
+              <label class="text-sm font-medium">Description</label>
+              <textarea rows="5" class="w-full px-3 py-2 border rounded-lg"></textarea>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm font-medium">Category</label>
+                <select class="w-full h-[42px] px-3 border rounded-lg">
+                  <option>Beverage</option>
+                </select>
+              </div>
+              <div>
+                <label class="text-sm font-medium">Sub Category</label>
+                <select class="w-full h-[42px] px-3 border rounded-lg">
+                  <option>Tea Product</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm font-medium">SKU</label>
+                <input class="w-full h-[42px] px-3 border rounded-lg" />
+              </div>
+              <div>
+                <label class="text-sm font-medium">Stock Quantity</label>
+                <input class="w-full h-[42px] px-3 border rounded-lg" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="text-sm font-medium">Regular Price</label>
+                <input class="w-full h-[42px] px-3 border rounded-lg" />
+              </div>
+              <div>
+                <label class="text-sm font-medium">Sale Price</label>
+                <input class="w-full h-[42px] px-3 border rounded-lg" />
+              </div>
+            </div>
+
+            <div>
+              <label class="text-sm font-medium">Tags</label>
+              <div class="flex gap-2 mt-2">
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Lorem</span>
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Lorem</span>
+              </div>
+            </div>
+
+            <div class="flex gap-4 pt-6">
+              <button class="bg-green-600 text-white px-6 py-2 rounded">UPDATE</button>
+              <button class="bg-red-600 text-white px-6 py-2 rounded">DELETE</button>
+              <button class="border px-6 py-2 rounded">CANCEL</button>
+            </div>
+
+          </div>
+
+          <!-- RIGHT PANEL -->
+          <div class="space-y-4">
+
+            <img
+              src="https://via.placeholder.com/220"
+              class="mx-auto rounded-lg border"
+              alt="Product"
+            />
+
+            <div class="border-2 border-dashed rounded-lg p-6 text-center text-gray-400">
+              Drop your image here or browse<br/>
+              <span class="text-xs">jpeg, png are allowed</span>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+</div>
+
+</body>
+</html>
