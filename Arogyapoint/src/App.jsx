@@ -1,3 +1,4 @@
+import logo from './assets/arogyalogo.png'
 function App() {
   return (
     <div className="bg-[#ECECE6] min-h-screen text-gray-800">
@@ -9,7 +10,7 @@ function App() {
           {/* Logo */}
           <div className="flex items-center gap-2">
             <img
-              src="/assets/arogyalogo.png"
+              src={logo}
               alt="ArogyaPoint"
               className="w-[150px]"
             />
