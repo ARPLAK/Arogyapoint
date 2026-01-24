@@ -1,4 +1,6 @@
-import logo from './assets/arogyalogo.png'
+import logo from './assets/arogyalogo.png';
+import productImage from './assets/arogyabox.png';
+
 function App() {
   return (
     <div className="bg-[#ECECE6] min-h-screen text-gray-800">
@@ -8,13 +10,7 @@ function App() {
         <div className="h-[96px] px-6 flex items-center justify-between">
 
           {/* Logo */}
-          <div className="flex items-center gap-2">
-            <img
-              src={logo}
-              alt="ArogyaPoint"
-              className="w-[150px]"
-            />
-          </div>
+          <img src={logo} alt="Arogyapoint" className="w-[150px]" />
 
           {/* Search */}
           <div className="flex-1 flex justify-center">
@@ -39,28 +35,17 @@ function App() {
 
         {/* SIDEBAR */}
         <aside className="w-[260px] bg-white border-r border-[#23232133] min-h-[calc(100vh-96px)]">
-
           <nav className="p-4 space-y-2 text-sm">
+            <div className="px-3 py-2 text-gray-500">DASHBOARD</div>
+            <a className="px-3 py-2 rounded bg-green-600 text-white">ALL PRODUCTS</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">COUPON</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">ADD NEW PRODUCT</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">ORDER LIST</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">CUSTOMER</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">STOCK LIST</a>
+            <a className="block px-3 py-2 hover:bg-gray-100">RETURNS</a>
 
-            <div className="flex items-center gap-2 px-3 py-2 text-gray-500">
-              DASHBOARD
-            </div>
-
-            <a className="flex items-center gap-2 px-3 py-2 rounded bg-green-600 text-white">
-              ALL PRODUCTS
-            </a>
-
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">COUPON</a>
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">ADD NEW PRODUCT</a>
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">ORDER LIST</a>
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">CUSTOMER</a>
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">STOCK LIST</a>
-            <a className="block px-3 py-2 rounded hover:bg-gray-100">RETURNS</a>
-
-            <div className="mt-6 text-xs uppercase text-gray-400">
-              Categories
-            </div>
-
+            <div className="mt-6 text-xs uppercase text-gray-400">Categories</div>
             <a className="block px-3 py-2 hover:bg-gray-100">Food</a>
             <a className="block px-3 py-2 hover:bg-gray-100">Beverage</a>
             <a className="block px-3 py-2 hover:bg-gray-100">Tea Product</a>
@@ -80,12 +65,13 @@ function App() {
           </div>
 
           {/* PRODUCT CARD */}
-          <div className="max-w-[1120px] bg-white rounded-xl shadow p-6">
+          <div className="w-[1108px] bg-white rounded-[16px] p-[24px] flex flex-col gap-[40px]">
 
-            <div className="grid grid-cols-[3fr_2fr] gap-8">
+            {/* INNER FRAME */}
+            <div className="w-[1060px] flex gap-[47px]">
 
-              {/* LEFT FORM */}
-              <div className="space-y-4">
+              {/* LEFT PANEL */}
+              <div className="w-[556px] flex flex-col gap-[24px]">
 
                 <div>
                   <label className="text-sm font-medium">Product Name</label>
@@ -122,42 +108,46 @@ function App() {
                 <div>
                   <label className="text-sm font-medium">Tag</label>
                   <div className="flex gap-2 mt-2">
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
-                      Lorem
-                    </span>
-                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">
-                      Lorem
-                    </span>
+                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Lorem</span>
+                    <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm">Lorem</span>
                   </div>
-                </div>
-
-                <div className="flex gap-4 pt-6">
-                  <button className="bg-green-600 text-white px-6 py-2 rounded">
-                    UPDATE
-                  </button>
-                  <button className="bg-red-600 text-white px-6 py-2 rounded">
-                    DELETE
-                  </button>
-                  <button className="border px-6 py-2 rounded">
-                    CANCEL
-                  </button>
                 </div>
               </div>
 
               {/* RIGHT PANEL */}
-              <div className="space-y-4">
+              <div className="w-[457px] h-[1152px] flex flex-col gap-[24px]">
 
-                <div className="border rounded-lg h-[260px] flex items-center justify-center">
-                  Product Image
+                {/* IMAGE SECTION */}
+                <div className="w-[457px] h-[444px] p-[8px] bg-[#FAFAFA] rounded-[16px]">
+                  <div className="w-[441px] h-[428px] bg-[#00000033] rounded-[8px] overflow-hidden">
+                    <img
+                      src={productImage}
+                      alt="Product"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                 </div>
 
-                <div className="border-2 border-dashed rounded-lg p-6 text-center text-gray-400">
+                {/* UPLOAD SECTION */}
+                <div className="w-[457px] border-2 border-dashed rounded-[16px] p-6 text-center text-gray-400">
                   Drop your image here or browse
                   <div className="text-xs mt-1">jpeg, png are allowed</div>
                 </div>
 
-              </div>
+                {/* BUTTON FRAME */}
+                <div className="w-[457px] h-[48px] flex gap-[16px] mt-auto">
+                  <button className="bg-green-600 text-white px-6 rounded h-full">
+                    UPDATE
+                  </button>
+                  <button className="bg-red-600 text-white px-6 rounded h-full">
+                    DELETE
+                  </button>
+                  <button className="border px-6 rounded h-full">
+                    CANCEL
+                  </button>
+                </div>
 
+              </div>
             </div>
           </div>
         </main>
@@ -167,4 +157,3 @@ function App() {
 }
 
 export default App;
-
